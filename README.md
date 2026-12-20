@@ -7,4 +7,4 @@
 -->
 #### ✈️Status
 <!-- [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=hs02uly&show_icons=true&include_all_commits=true&theme=light_github)](https://github-stats-extended.vercel.app/api?username=hs02uly&show_icons=true&include_all_commits=true&theme=light_github) -->
-[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=hs02uly&layout=donut&langs_count=4&theme=ambient_gradient)](https://github-stats-extended.vercel.app/api/top-langs?username=hs02uly&layout=donut&langs_count=4&theme=ambient_gradient)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=hs02uly&langs_count=4&theme=ambient_gradient)](https://github-stats-extended.vercel.app/api/top-langs?username=hs02uly&langs_count=4&theme=ambient_gradient)
